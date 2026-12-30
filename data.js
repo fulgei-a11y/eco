@@ -1,7 +1,7 @@
 /* Dati del giorno, generati automaticamente due volte al giorno. */
 window.ECO = {
-  "aggiornato": "2026-12-30T15:14:51+01:00",
-  "edizione": "sera",
+  "aggiornato": "2026-12-31T00:32:10+01:00",
+  "edizione": "mattina",
   "testiIA": false,
   "fonti": {
     "aggiornate": [
@@ -49,12 +49,12 @@ window.ECO = {
     "nonAggiornate": []
   },
   "titolo": "Piazza Affari stabile, inflazione alta al 5,6%",
-  "sintesi": "Oggi il FTSE MIB chiude a 51.668 punti (+0,16%), mentre l'S&P 500 di Wall Street segna −0,34%. L'inflazione italiana è al 5,6% (novembre 2026): è il fattore che pesa di più sul potere d'acquisto delle famiglie. Lo spread BTP-Bund è a 120 punti base (media di novembre 2026).",
+  "sintesi": "Nell'ultima seduta il FTSE MIB ha chiuso a 51.683 punti (+0,19%), mentre l'S&P 500 di Wall Street segna −0,84%. L'inflazione italiana è al 5,6% (novembre 2026): è il fattore che pesa di più sul potere d'acquisto delle famiglie. Lo spread BTP-Bund è a 120 punti base (media di novembre 2026).",
   "climi": {
     "mercati": {
-      "valore": 49,
+      "valore": 46,
       "etichetta": "Variabile",
-      "nota": "Da Piazza Affari e Wall Street nella seduta di oggi; VIX a 15,6."
+      "nota": "Da Piazza Affari e Wall Street nell'ultima seduta; VIX a 16,8."
     },
     "famiglie": {
       "valore": 85,
@@ -80,7 +80,7 @@ window.ECO = {
     {
       "tema": "Investimenti",
       "titolo": "Il piano conta più della seduta",
-      "testo": "Piazza Affari segna +0,16% nella seduta di oggi e +4,8% nell'ultimo mese. L'azionario mondiale, riferimento di molti piani di accumulo, è a +3,6% in un mese. Per chi investe a lungo termine contano costi bassi, diversificazione e versamenti regolari.",
+      "testo": "Piazza Affari segna +0,19% nell'ultima seduta e +4,8% nell'ultimo mese. L'azionario mondiale, riferimento di molti piani di accumulo, è a +3,1% in un mese. Per chi investe a lungo termine contano costi bassi, diversificazione e versamenti regolari.",
       "azione": "Simula un piano di accumulo",
       "link": "#strumenti"
     },
@@ -102,19 +102,19 @@ window.ECO = {
           "unita": "pt",
           "decimali": 0,
           "buono": null,
-          "valore": 51668,
-          "var": 0.16,
+          "valore": 51683,
+          "var": 0.19,
           "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/FTSEMIB.MI",
           "rend": {
-            "m1": 4.82,
-            "m3": 0.58,
-            "ytd": 14.96,
-            "y1": 14.96
+            "m1": 4.85,
+            "m3": 0.61,
+            "ytd": 14.99,
+            "y1": 14.99
           },
-          "inizio": "2026-06-30",
-          "mese": 4.82,
+          "inizio": "2026-06-29",
+          "mese": 4.85,
           "nota": "Indice principale di Piazza Affari"
         },
         {
@@ -123,19 +123,19 @@ window.ECO = {
           "unita": "pt",
           "decimali": 0,
           "buono": null,
-          "valore": 6315,
-          "var": 0.29,
+          "valore": 6311,
+          "var": 0.23,
           "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/%5ESTOXX50E",
           "rend": {
-            "m1": 3.66,
-            "m3": 0.73,
-            "ytd": 8.95,
-            "y1": 8.95
+            "m1": 3.6,
+            "m3": 0.67,
+            "ytd": 8.89,
+            "y1": 8.89
           },
-          "inizio": "2026-06-30",
-          "mese": 3.66,
+          "inizio": "2026-06-29",
+          "mese": 3.6,
           "nota": "Le 50 maggiori società dell'area euro"
         },
         {
@@ -155,7 +155,7 @@ window.ECO = {
             "ytd": 8.55,
             "y1": 8.55
           },
-          "inizio": "2026-06-30",
+          "inizio": "2026-06-29",
           "mese": 4.77,
           "nota": "Borsa di Francoforte"
         },
@@ -165,19 +165,19 @@ window.ECO = {
           "unita": "€",
           "decimali": 2,
           "buono": null,
-          "valore": 133.29,
-          "var": 0.48,
+          "valore": 132.61,
+          "var": -0.03,
           "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/SWDA.MI",
           "rend": {
-            "m1": 3.61,
-            "m3": 3.21,
-            "ytd": 19.21,
-            "y1": 19.21
+            "m1": 3.08,
+            "m3": 2.69,
+            "ytd": 18.6,
+            "y1": 18.6
           },
-          "inizio": "2026-06-29",
-          "mese": 3.61,
+          "inizio": "2026-06-26",
+          "mese": 3.08,
           "nota": "ETF iShares Core MSCI World quotato a Milano: misura l'azionario globale"
         },
         {
@@ -186,19 +186,19 @@ window.ECO = {
           "unita": "pt",
           "decimali": 2,
           "buono": null,
-          "valore": 7393.4,
-          "var": -0.34,
-          "data": "2026-12-29",
+          "valore": 7331.44,
+          "var": -0.84,
+          "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/%5EGSPC",
           "rend": {
-            "m1": 1.31,
-            "m3": -3.62,
-            "ytd": 8,
-            "y1": 7.21
+            "m1": -0.18,
+            "m3": -4.18,
+            "ytd": 7.1,
+            "y1": 7.1
           },
-          "inizio": "2026-06-25",
-          "mese": 1.31,
+          "inizio": "2026-06-26",
+          "mese": -0.18,
           "nota": "Le 500 maggiori società USA"
         },
         {
@@ -207,19 +207,19 @@ window.ECO = {
           "unita": "pt",
           "decimali": 2,
           "buono": null,
-          "valore": 24936.33,
-          "var": -0.61,
-          "data": "2026-12-29",
+          "valore": 24729.82,
+          "var": -0.83,
+          "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/%5EIXIC",
           "rend": {
-            "m1": 3.34,
-            "m3": -6.95,
-            "ytd": 7.29,
-            "y1": 6.48
+            "m1": 1.02,
+            "m3": -7.93,
+            "ytd": 6.4,
+            "y1": 6.4
           },
-          "inizio": "2026-06-25",
-          "mese": 3.34,
+          "inizio": "2026-06-26",
+          "mese": 1.02,
           "nota": "Indice dei tecnologici USA"
         },
         {
@@ -239,7 +239,7 @@ window.ECO = {
             "ytd": 21.3,
             "y1": 21.3
           },
-          "inizio": "2026-06-22",
+          "inizio": "2026-06-19",
           "mese": 1.65,
           "nota": "Borsa di Tokyo, in yen"
         },
@@ -249,19 +249,19 @@ window.ECO = {
           "unita": "pt",
           "decimali": 2,
           "buono": "giu",
-          "valore": 15.59,
-          "var": 0.26,
+          "valore": 16.82,
+          "var": 8.17,
           "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/%5EVIX",
           "rend": {
-            "m1": -29.01,
-            "m3": -4.59,
-            "ytd": 4.28,
-            "y1": 8.79
+            "m1": -23.41,
+            "m3": 2.94,
+            "ytd": 12.51,
+            "y1": 17.38
           },
           "inizio": "2026-06-30",
-          "mese": -29.01,
+          "mese": -23.41,
           "nota": "Sopra 25 i mercati sono nervosi, sotto 15 tranquilli"
         }
       ]
@@ -275,19 +275,19 @@ window.ECO = {
           "unita": "€",
           "decimali": 2,
           "buono": null,
-          "valore": 44.94,
-          "var": 0.69,
+          "valore": 44.51,
+          "var": -0.26,
           "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/EIMI.MI",
           "rend": {
-            "m1": -0.14,
-            "m3": -6.93,
-            "ytd": 16.99,
-            "y1": 16.99
+            "m1": -1.09,
+            "m3": -7.81,
+            "ytd": 15.88,
+            "y1": 15.88
           },
-          "inizio": "2026-06-29",
-          "mese": -0.14,
+          "inizio": "2026-06-26",
+          "mese": -1.09,
           "nota": "ETF iShares MSCI EM IMI quotato a Milano: oltre 3.000 aziende di Cina, India, Taiwan, Brasile"
         },
         {
@@ -307,7 +307,7 @@ window.ECO = {
             "ytd": -4.02,
             "y1": -3.32
           },
-          "inizio": "2026-06-23",
+          "inizio": "2026-06-22",
           "mese": -4.1,
           "nota": "Le 50 maggiori società indiane, in rupie"
         },
@@ -328,7 +328,7 @@ window.ECO = {
             "ytd": -9.71,
             "y1": -9.62
           },
-          "inizio": "2026-06-24",
+          "inizio": "2026-06-23",
           "mese": -2.47,
           "nota": "Borsa di Shanghai, in yuan"
         },
@@ -338,19 +338,19 @@ window.ECO = {
           "unita": "pt",
           "decimali": 0,
           "buono": null,
-          "valore": 168511,
-          "var": 0.17,
+          "valore": 168104,
+          "var": -0.07,
           "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/%5EBVSP",
           "rend": {
-            "m1": -5.52,
-            "m3": -9.57,
-            "ytd": 4.58,
-            "y1": 4.58
+            "m1": -5.74,
+            "m3": -9.79,
+            "ytd": 4.33,
+            "y1": 4.33
           },
           "inizio": "2026-06-24",
-          "mese": -5.52,
+          "mese": -5.74,
           "nota": "Borsa di San Paolo, in real"
         }
       ]
@@ -556,25 +556,25 @@ window.ECO = {
           "nome": "Oro al grammo",
           "unita": "€/g",
           "decimali": 2,
-          "valore": 107.72,
-          "var": 0.36,
-          "data": "2026-12-30",
-          "nota": "Oro puro. A 18 carati circa 80,79 €/g",
+          "valore": 107.22,
+          "var": 0.02,
+          "data": "2026-12-31",
+          "nota": "Oro puro. A 18 carati circa 80,41 €/g",
           "fonte": "Calcolo su Yahoo Finance e BCE",
           "url": "https://finance.yahoo.com/quote/GC%3DF",
           "rend": {
-            "m1": -0.08,
-            "m3": -9.24,
-            "ytd": -9.33,
-            "y1": -10.08,
-            "dalMax": -25.8,
-            "dalMin": 4.5,
-            "ma200": -12,
+            "m1": -0.55,
+            "m3": -9.79,
+            "ytd": -9.76,
+            "y1": -10.51,
+            "dalMax": -26.2,
+            "dalMin": 4.1,
+            "ma200": -12.3,
             "vol": 28.5,
             "calo1a": -29.1
           },
           "inizio": "2026-06-26",
-          "mese": 1.01
+          "mese": -0.54
         },
         {
           "id": "argento",
@@ -582,19 +582,19 @@ window.ECO = {
           "unita": "$/oz",
           "decimali": 2,
           "buono": null,
-          "valore": 41.57,
-          "var": 1.06,
-          "data": "2026-12-30",
+          "valore": 40.65,
+          "var": 0,
+          "data": "2026-12-31",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/SI%3DF",
           "rend": {
-            "m1": -3.14,
-            "m3": -30.83,
-            "ytd": -40.73,
-            "y1": -46.27
+            "m1": -5.28,
+            "m3": -32.36,
+            "ytd": -42.04,
+            "y1": -47.46
           },
           "inizio": "2026-06-26",
-          "mese": -3.14,
+          "mese": -5.28,
           "nota": "Metallo prezioso e industriale, più volatile dell'oro"
         },
         {
@@ -603,19 +603,19 @@ window.ECO = {
           "unita": "$/oz",
           "decimali": 0,
           "buono": null,
-          "valore": 1379,
-          "var": -0.93,
-          "data": "2026-12-30",
+          "valore": 1375,
+          "var": 0,
+          "data": "2026-12-31",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/PL%3DF",
           "rend": {
-            "m1": 6.07,
-            "m3": -18.99,
-            "ytd": -32.22,
-            "y1": -38.23
+            "m1": 5.75,
+            "m3": -19.24,
+            "ytd": -32.43,
+            "y1": -38.41
           },
           "inizio": "2026-06-26",
-          "mese": 6.07,
+          "mese": 5.75,
           "nota": "Usato in gioielleria e catalizzatori auto"
         },
         {
@@ -624,19 +624,19 @@ window.ECO = {
           "unita": "$/lb",
           "decimali": 2,
           "buono": null,
-          "valore": 5.56,
-          "var": 3.39,
-          "data": "2026-12-30",
+          "valore": 5.51,
+          "var": 0,
+          "data": "2026-12-31",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/HG%3DF",
           "rend": {
-            "m1": 1.8,
-            "m3": -15.22,
-            "ytd": -1.23,
-            "y1": -2.92
+            "m1": 0.86,
+            "m3": -16.01,
+            "ytd": -2.15,
+            "y1": -3.81
           },
           "inizio": "2026-06-26",
-          "mese": 1.8,
+          "mese": 0.86,
           "nota": "Termometro dell'economia mondiale: sale quando l'industria cresce"
         }
       ]
@@ -649,39 +649,39 @@ window.ECO = {
           "nome": "Euro / Dollaro",
           "unita": "$",
           "decimali": 4,
-          "valore": 1.0662,
-          "var": -0.14,
-          "data": "2026-12-29",
+          "valore": 1.0597,
+          "var": -0.61,
+          "data": "2026-12-30",
           "nota": "Cambio ufficiale BCE. Un euro forte rende più economici acquisti e viaggi in dollari",
           "fonte": "BCE",
           "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.it.html",
-          "mese": -2.85
+          "mese": -3.29
         },
         {
           "id": "eurgbp",
           "nome": "Euro / Sterlina",
           "unita": "£",
           "decimali": 4,
-          "valore": 0.8342,
-          "var": -0.15,
-          "data": "2026-12-29",
+          "valore": 0.8345,
+          "var": 0.04,
+          "data": "2026-12-30",
           "nota": "Cambio ufficiale BCE, utile per viaggi e acquisti nel Regno Unito",
           "fonte": "BCE",
           "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.it.html",
-          "mese": -0.41
+          "mese": -0.07
         },
         {
           "id": "eurchf",
           "nome": "Euro / Franco svizzero",
           "unita": "CHF",
           "decimali": 4,
-          "valore": 0.9242,
-          "var": 0.05,
-          "data": "2026-12-29",
+          "valore": 0.921,
+          "var": -0.35,
+          "data": "2026-12-30",
           "nota": "Cambio ufficiale BCE, utile per frontalieri e viaggi in Svizzera",
           "fonte": "BCE",
           "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.it.html",
-          "mese": 0.97
+          "mese": 0.58
         },
         {
           "id": "btc",
@@ -689,19 +689,19 @@ window.ECO = {
           "unita": "$",
           "decimali": 0,
           "buono": null,
-          "valore": 48766,
-          "var": 1.53,
-          "data": "2026-12-30",
+          "valore": 49756,
+          "var": 0,
+          "data": "2026-12-31",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/BTC-USD",
           "rend": {
-            "m1": -18.09,
-            "m3": -41.63,
-            "ytd": -45.04,
-            "y1": -44.85
+            "m1": -16.43,
+            "m3": -40.45,
+            "ytd": -43.93,
+            "y1": -43.73
           },
           "inizio": "2026-08-23",
-          "mese": -18.09,
+          "mese": -16.43,
           "nota": "Asset speculativo, molto volatile e non protetto"
         }
       ]
@@ -729,19 +729,19 @@ window.ECO = {
           "unita": "%",
           "decimali": 2,
           "buono": "neutro",
-          "valore": 5.07,
-          "var": 0.16,
+          "valore": 5.06,
+          "var": -0.16,
           "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/%5ETNX",
           "rend": {
-            "m1": 3.03,
-            "m3": -4.18,
-            "ytd": 21.84,
-            "y1": 22.81
+            "m1": 2.7,
+            "m3": -4.48,
+            "ytd": 21.45,
+            "y1": 22.42
           },
           "inizio": "2026-06-26",
-          "mese": 3.03,
+          "mese": 2.7,
           "nota": "Rendimento del decennale USA, riferimento mondiale"
         },
         {
@@ -750,19 +750,19 @@ window.ECO = {
           "unita": "pt",
           "decimali": 2,
           "buono": null,
-          "valore": 50455.94,
-          "var": -0.05,
-          "data": "2026-12-29",
+          "valore": 49962.51,
+          "var": -0.98,
+          "data": "2026-12-30",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/%5EDJI",
           "rend": {
-            "m1": -0.63,
-            "m3": -1.74,
-            "ytd": 4.98,
-            "y1": 4.32
+            "m1": -1.69,
+            "m3": -1.85,
+            "ytd": 3.95,
+            "y1": 3.95
           },
-          "inizio": "2026-06-25",
-          "mese": -0.63,
+          "inizio": "2026-06-26",
+          "mese": -1.69,
           "nota": "Indice storico di Wall Street"
         },
         {
@@ -771,19 +771,19 @@ window.ECO = {
           "unita": "$/bbl",
           "decimali": 2,
           "buono": "giu",
-          "valore": 85.29,
-          "var": -4.57,
-          "data": "2026-12-30",
+          "valore": 85.46,
+          "var": 0,
+          "data": "2026-12-31",
           "fonte": "Yahoo Finance",
           "url": "https://finance.yahoo.com/quote/BZ%3DF",
           "rend": {
-            "m1": -10.84,
-            "m3": -17.62,
-            "ytd": 40.16,
-            "y1": 37.74
+            "m1": -10.66,
+            "m3": -17.45,
+            "ytd": 40.44,
+            "y1": 38.02
           },
           "inizio": "2026-06-26",
-          "mese": -10.84,
+          "mese": -10.66,
           "nota": "Riferimento per carburanti ed energia"
         }
       ]
@@ -791,28 +791,44 @@ window.ECO = {
   ],
   "notizie": [
     {
-      "titolo": "Cala la bolletta della luce, -7,6% nel primo trimestre 2027 per vulnerabili",
-      "testo": "'In calo i prezzi per l'acquisto delle materie prime energetiche'",
+      "titolo": "Primo trimestre 2027: bolletta della luce -7,6% per i clienti vulnerabili",
+      "testo": "Nel primo trimestre 2027, la bolletta elettrica per il cliente tipo vulnerabile servito in Maggior Tutela calerà del 7,6% rispetto ai tre mesi precedenti. Lo comunica l’Arera, Autorità di regolazione...",
+      "impatto": null,
+      "fonte": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/primo-trimestre-2027-bolletta-luce-76percento-AJEzyE1C",
+      "data": "2026-12-30T19:54:00.000Z"
+    },
+    {
+      "titolo": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
+      "testo": "",
+      "impatto": null,
+      "fonte": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_0eec98a3-425d-4cf7-bccc-6f57b1f7bd0a.html",
+      "data": "2026-12-30T19:12:59.000Z"
+    },
+    {
+      "titolo": "Il ceo di Kering fa mea culpa, da Pinault fiducia a de Meo",
+      "testo": "Dopo le polemiche sulle frasi per clienti e dipendenti. Il titolo soffre in Borsa",
+      "impatto": null,
+      "fonte": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/gucci-nel-ciclone-dopo-le-gaffe-kering-ai-minimi-da-luglio-2016.-de-meo_699d0dde-2c4f-4a56-b163-1a1f80642695.html",
+      "data": "2026-12-30T18:29:03.000Z"
+    },
+    {
+      "titolo": "Boccata d'ossigeno per le bollette, la luce cala del 7,6%",
+      "testo": "L'Arera aggiorna i costi per i clienti vulnerabili nel primo trimestre del 2027",
       "impatto": null,
       "fonte": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cala-la-bolletta-della-luce-76-nel-primo-trimestre-2027-per-vulnerabili_9ffac15e-ea34-4ddd-832f-f0c16bee5e4c.html",
-      "data": "2026-12-30T14:11:13.000Z"
+      "data": "2026-12-30T17:54:07.000Z"
     },
     {
-      "titolo": "Il petrolio cala ancora, il Wti è sotto i 77 dollari",
-      "testo": "Anche il Brent è in ribasso e viaggia a 87 dollari",
+      "titolo": "Soros, il family office passa sotto il controllo della fondazione filatropica",
+      "testo": "Nuovo passo del capitalismo americano nella filantropia. George Soros sta riorganizzando il suo family office e la sua rete filantropica assumerà il controllo diretto della società di gestione patrimoniale che...",
       "impatto": null,
-      "fonte": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/il-petrolio-cala-ancora-il-wti-e-sotto-i-77-dollari_d759196e-27bf-4ed2-9058-bf37a1b649e3.html",
-      "data": "2026-12-30T14:09:37.000Z"
-    },
-    {
-      "titolo": "Nel 2026 la capitalizzazione di Piazza Affari cresce ancora a 1.181 miliardi",
-      "testo": "Un valore pari al 51,7% del Pil italiano. Ftse Mib +14,8%",
-      "impatto": null,
-      "fonte": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/nel-2026-la-capitalizzazione-di-piazza-affari-cresce-ancora-a-1.181-miliardi_018b3d66-5df2-4a61-a232-5185b8ac66b8.html",
-      "data": "2026-12-30T14:09:14.000Z"
+      "fonte": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/soros-family-office-finanziere-passa-sotto-fondazione-filatropica-AJxVhw0C",
+      "data": "2026-12-30T15:35:00.000Z"
     },
     {
       "titolo": "Fiducia dei consumatori e delle imprese – Dicembre 2026",
@@ -821,22 +837,6 @@ window.ECO = {
       "fonte": "Istat",
       "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-dicembre-2026/",
       "data": "2026-12-30T09:00:00.000Z"
-    },
-    {
-      "titolo": "Borse europee poco mosse in attesa dei verbali Fed. Petrolio in netto calo",
-      "testo": "Focus sull’aumento delle scorte di greggio negli Usa. Gli investitori guardano ai possibili indizi sul percorso dei tassi della banca centrale per il 2027. Spread a 108 punti",
-      "impatto": null,
-      "fonte": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/borse-asiatiche-incerte-fine-anno-yen-rialzo-attesi-verbali-fed-AJZX5Z0C",
-      "data": "2026-12-30T06:53:00.000Z"
-    },
-    {
-      "titolo": "I robot si allenano in una palestra di 600 metri quadri a Padova",
-      "testo": "Iniziativa di Human Robotics, startup milanese - Allenamenti mirati, dalla sicurezza sul lavoro all’assistenza domiciliare, dalla Gdo all’agricoltura",
-      "impatto": null,
-      "fonte": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/i-robot-si-allenano-una-palestra-600-metri-quadri-padova-AJKvx4zC",
-      "data": "2026-12-30T06:29:49.000Z"
     }
   ],
   "agenda": [
@@ -883,27 +883,6 @@ window.ECO = {
       "fonte": "Il Sole 24 Ore",
       "url": "https://www.ilsole24ore.com/art/gli-effetti-spesa-pensionistica-e-sanitaria-transizione-demografica-AJkRHF0C",
       "data": "2026-12-30T04:04:14.000Z"
-    },
-    {
-      "titolo": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
-      "testo": "Meloni: 'Scelte responsabili'. Giorgetti scherza sui contanti. Dl bollette a gennaio",
-      "fonte": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html",
-      "data": "2026-12-29T17:55:26.000Z"
-    },
-    {
-      "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
-      "testo": "Famiglie,imprese,sanità e crescita. Ancora molto da fare per Italia più forte e più giusta",
-      "fonte": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_fd610836-e818-407e-ae46-c53c88acbf99.html",
-      "data": "2026-12-29T15:46:34.000Z"
-    },
-    {
-      "titolo": "L’appello della giustizia tributaria: serve una proroga sui pensionamenti",
-      "testo": "Senza interventi, 279 giudici cesseranno il servizio dal 1° gennaio. Si rischiano ritardi nella definizione delle controversie e nella riscossione",
-      "fonte": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/l-appello-giustizia-tributaria-serve-proroga-pensionamenti-AJoHICzC",
-      "data": "2026-12-29T04:06:27.000Z"
     }
   ],
   "rendimenti": {
@@ -955,18 +934,18 @@ window.ECO = {
     }
   },
   "bitcoin": {
-    "prezzoEur": 45950,
-    "prezzoUsd": 48766,
-    "var24h": 1.00006,
-    "var7g": 4.05038,
-    "var30g": -17.51334,
-    "var1a": -44.53741,
+    "prezzoEur": 46945,
+    "prezzoUsd": 49750,
+    "var24h": 3.45962,
+    "var7g": 5.89129,
+    "var30g": -16.05331,
+    "var1a": -43.69145,
     "athEur": 107662,
     "athData": "2025-10-06",
-    "daAth": -57.32005,
-    "capEur": 924714359042,
-    "aggiornatoPrezzo": "2026-12-30T14:12:50.000Z",
-    "dominanza": 54.2,
+    "daAth": -56.39564,
+    "capEur": 944742767145,
+    "aggiornatoPrezzo": "2026-12-30T23:30:57.000Z",
+    "dominanza": 54.7,
     "paura": {
       "valore": 10,
       "etichetta": "Extreme Fear",
@@ -1006,22 +985,22 @@ window.ECO = {
       "settimana": 10,
       "mese": 19
     },
-    "altezza": 982315,
-    "offerta": 20132238,
+    "altezza": 982375,
+    "offerta": 20132425,
     "halving": {
       "blocco": 1050000,
-      "mancano": 67685,
+      "mancano": 67625,
       "premioOra": 3.125,
       "premioDopo": 1.5625,
       "data": "2028-03-11"
     },
     "commissioni": {
-      "veloce": 2,
+      "veloce": 1,
       "mezzora": 1,
       "ora": 1,
       "minima": 1
     },
-    "hashrate": 926,
+    "hashrate": 938,
     "hashrateSerie": [
       904,
       1013,
@@ -1055,7 +1034,7 @@ window.ECO = {
       922
     ],
     "difficolta": {
-      "avanzamento": 25.9,
+      "avanzamento": 28.9,
       "variazione": 7.69,
       "data": "2027-01-09",
       "tempoMedio": 9.3
@@ -1647,11 +1626,10 @@ window.ECO = {
       ],
       [
         "2026-12",
-        45978.96
+        46968.33
       ]
     ],
     "giornaliero": [
-      66559.0469,
       67676.4297,
       67296.7969,
       67802.3672,
@@ -1780,27 +1758,28 @@ window.ECO = {
       46023.7813,
       45878.7656,
       45196.9648,
-      45978.96
+      46968.3281,
+      46968.33
     ],
     "giornalieroInizio": "2026-08-23",
     "rend": {
-      "m1": -15.95,
-      "m3": -37.67,
-      "ytd": -39.11,
-      "y1": -38.93
+      "m1": -14.14,
+      "m3": -36.33,
+      "ytd": -37.8,
+      "y1": -37.62
     },
     "caloMassimo": {
       "valore": -74.4,
       "da": "2017-12",
       "a": "2019-01"
     },
-    "data": "2026-12-30T15:14:39+01:00",
-    "dominanzaEth": 10.7,
-    "totaleEur": 1702416202183,
-    "totaleVar24h": -1.77
+    "data": "2026-12-31T00:31:56+01:00",
+    "dominanzaEth": 10.6,
+    "totaleEur": 1723208092986,
+    "totaleVar24h": -0.5
   },
   "cripto": {
-    "data": "2026-12-30T15:14:42+01:00",
+    "data": "2026-12-31T00:31:59+01:00",
     "fonte": "CoinGecko",
     "monete": [
       {
@@ -1808,14 +1787,14 @@ window.ECO = {
         "simbolo": "BTC",
         "nome": "Bitcoin",
         "rank": 1,
-        "prezzo": 45959,
-        "cap": 924932300906,
-        "volume": 21102655861,
-        "v24h": 1.63,
-        "v7g": 3.18,
-        "v30g": -18.21,
-        "v1a": -44.59,
-        "daAth": -57.31,
+        "prezzo": 46945,
+        "cap": 944742767145,
+        "volume": 23827937442,
+        "v24h": 3.76,
+        "v7g": 5.69,
+        "v30g": -15.89,
+        "v1a": -43.78,
+        "daAth": -56.4,
         "ath": 107662,
         "athData": "2025-10-06",
         "offerta": 20124391,
@@ -1826,14 +1805,14 @@ window.ECO = {
         "simbolo": "ETH",
         "nome": "Ethereum",
         "rank": 2,
-        "prezzo": 1488.7,
-        "cap": 182150030726,
-        "volume": 7259174810,
-        "v24h": 2.71,
-        "v7g": 3.8,
-        "v30g": -4.81,
-        "v1a": -46.97,
-        "daAth": -64.8,
+        "prezzo": 1492.28,
+        "cap": 182580326214,
+        "volume": 7931360280,
+        "v24h": 3.19,
+        "v7g": 4.08,
+        "v30g": -4.03,
+        "v1a": -46.75,
+        "daAth": -64.72,
         "ath": 4229.76,
         "athData": "2025-08-24",
         "offerta": 122349759,
@@ -1844,14 +1823,14 @@ window.ECO = {
         "simbolo": "USDT",
         "nome": "Tether",
         "rank": 3,
-        "prezzo": 0.94152,
-        "cap": 159466087842,
-        "volume": 32232383382,
-        "v24h": 0.59,
-        "v7g": 0.01,
-        "v30g": 0.01,
-        "v1a": 0.04,
-        "daAth": -19.23,
+        "prezzo": 0.942878,
+        "cap": 159691730875,
+        "volume": 109396565858,
+        "v24h": 0.28,
+        "v7g": 0.02,
+        "v30g": 0.02,
+        "v1a": 0.01,
+        "daAth": -19.12,
         "ath": 1.17,
         "athData": "2025-01-25",
         "offerta": 169366307906,
@@ -1862,17 +1841,17 @@ window.ECO = {
         "simbolo": "USDC",
         "nome": "USDC",
         "rank": 4,
-        "prezzo": 0.941946,
-        "cap": 65090678799,
-        "volume": 10747624105,
-        "v24h": 0.59,
+        "prezzo": 0.943322,
+        "cap": 65171529387,
+        "volume": 11478487784,
+        "v24h": 0.29,
         "v7g": 0.01,
-        "v30g": 0.01,
-        "v1a": -0.01,
-        "daAth": -9.65,
+        "v30g": 0.02,
+        "v1a": -0.02,
+        "daAth": -9.52,
         "ath": 1.043,
         "athData": "2022-09-27",
-        "offerta": 69100414020,
+        "offerta": 69087226840,
         "offertaMax": null
       },
       {
@@ -1880,17 +1859,17 @@ window.ECO = {
         "simbolo": "BNB",
         "nome": "BNB",
         "rank": 5,
-        "prezzo": 433.86,
-        "cap": 57056615990,
-        "volume": 345739648,
-        "v24h": 1.01,
-        "v7g": 1.86,
-        "v30g": -16.69,
-        "v1a": -46.22,
-        "daAth": -63.32,
+        "prezzo": 435.66,
+        "cap": 57292210522,
+        "volume": 409438111,
+        "v24h": 1.35,
+        "v7g": 1.77,
+        "v30g": -16.28,
+        "v1a": -46.41,
+        "daAth": -63.17,
         "ath": 1182.86,
         "athData": "2025-10-13",
-        "offerta": 131507610,
+        "offerta": 131507571,
         "offertaMax": 200000000
       },
       {
@@ -1898,14 +1877,14 @@ window.ECO = {
         "simbolo": "XRP",
         "nome": "XRP",
         "rank": 6,
-        "prezzo": 0.710958,
-        "cap": 45324065705,
-        "volume": 807233488,
-        "v24h": 0.98,
-        "v7g": -1.54,
-        "v30g": -19.89,
-        "v1a": -59.48,
-        "daAth": -78.36,
+        "prezzo": 0.711455,
+        "cap": 45352937079,
+        "volume": 934130194,
+        "v24h": 0.8,
+        "v7g": -2.19,
+        "v30g": -19.32,
+        "v1a": -59.74,
+        "daAth": -78.34,
         "ath": 3.28,
         "athData": "2025-01-16",
         "offerta": 63746614746,
@@ -1916,17 +1895,17 @@ window.ECO = {
         "simbolo": "SOL",
         "nome": "Solana",
         "rank": 7,
-        "prezzo": 56.92,
-        "cap": 33974999633,
-        "volume": 1430811039,
-        "v24h": 2.23,
-        "v7g": 2.16,
-        "v30g": -15.46,
-        "v1a": -51.37,
-        "daAth": -80.07,
+        "prezzo": 56.59,
+        "cap": 33776233299,
+        "volume": 1748328908,
+        "v24h": 1.26,
+        "v7g": 1.71,
+        "v30g": -16.2,
+        "v1a": -51.67,
+        "daAth": -80.19,
         "ath": 285.6,
         "athData": "2025-01-19",
-        "offerta": 596855758,
+        "offerta": 596851822,
         "offertaMax": null
       },
       {
@@ -1934,17 +1913,17 @@ window.ECO = {
         "simbolo": "FIGR_HELOC",
         "nome": "Figure Heloc",
         "rank": 8,
-        "prezzo": 0.97518,
-        "cap": 28207500464,
-        "volume": 72460765,
-        "v24h": 2.42,
-        "v7g": -0.19,
-        "v30g": -3.8,
-        "v1a": -0.02,
-        "daAth": -3.29,
+        "prezzo": 0.955154,
+        "cap": 27689373438,
+        "volume": 149202983,
+        "v24h": -2.49,
+        "v7g": -0.96,
+        "v30g": -1.24,
+        "v1a": 0.07,
+        "daAth": -5.28,
         "ath": 1.008,
         "athData": "2026-12-28",
-        "offerta": 28925633716,
+        "offerta": 28989421364,
         "offertaMax": null
       },
       {
@@ -1952,17 +1931,17 @@ window.ECO = {
         "simbolo": "TRX",
         "nome": "TRON",
         "rank": 9,
-        "prezzo": 0.269274,
-        "cap": 25611168762,
-        "volume": 190849040,
-        "v24h": 0.41,
-        "v7g": 1.11,
-        "v30g": -3.83,
-        "v1a": 0.31,
-        "daAth": -34.37,
+        "prezzo": 0.270247,
+        "cap": 25702856544,
+        "volume": 219248688,
+        "v24h": 0.44,
+        "v7g": 0.8,
+        "v30g": -2.7,
+        "v1a": -0.01,
+        "daAth": -34.14,
         "ath": 0.410308,
         "athData": "2024-12-03",
-        "offerta": 95109127276,
+        "offerta": 95108735982,
         "offertaMax": null
       },
       {
@@ -1970,14 +1949,14 @@ window.ECO = {
         "simbolo": "ZEC",
         "nome": "Zcash",
         "rank": 10,
-        "prezzo": 902.99,
-        "cap": 15448380462,
-        "volume": 1213117307,
-        "v24h": 16.72,
-        "v7g": 31.03,
-        "v30g": 24.29,
-        "v1a": 78.19,
-        "daAth": -68.61,
+        "prezzo": 923.33,
+        "cap": 15789605521,
+        "volume": 1129026344,
+        "v24h": 13.41,
+        "v7g": 36.29,
+        "v30g": 23.49,
+        "v1a": 85.36,
+        "daAth": -67.9,
         "ath": 2876.86,
         "athData": "2016-10-28",
         "offerta": 17100747,
@@ -1988,17 +1967,17 @@ window.ECO = {
         "simbolo": "HYPE",
         "nome": "Hyperliquid",
         "rank": 11,
-        "prezzo": 61.97,
-        "cap": 14557134316,
-        "volume": 1027838086,
-        "v24h": -2.1,
-        "v7g": -1.02,
-        "v30g": 0.85,
-        "v1a": 155.92,
-        "daAth": -28.47,
+        "prezzo": 62.36,
+        "cap": 14647803864,
+        "volume": 786181019,
+        "v24h": 2.2,
+        "v7g": -2.97,
+        "v30g": -0.06,
+        "v1a": 153.9,
+        "daAth": -28.02,
         "ath": 86.64,
         "athData": "2026-10-29",
-        "offerta": 234892108,
+        "offerta": 234878259,
         "offertaMax": 1000000000
       },
       {
@@ -2006,14 +1985,14 @@ window.ECO = {
         "simbolo": "LEO",
         "nome": "LEO Token",
         "rank": 12,
-        "prezzo": 8.43,
-        "cap": 7758125276,
-        "volume": 956306,
-        "v24h": 0.4,
-        "v7g": 1.04,
-        "v30g": -2.01,
-        "v1a": 2.29,
-        "daAth": -12.91,
+        "prezzo": 8.48,
+        "cap": 7801475961,
+        "volume": 1053915,
+        "v24h": 0.37,
+        "v7g": 0.58,
+        "v30g": -1.99,
+        "v1a": -1.79,
+        "daAth": -12.43,
         "ath": 9.68,
         "athData": "2025-03-02",
         "offerta": 919857852,
@@ -2024,17 +2003,17 @@ window.ECO = {
         "simbolo": "USDS",
         "nome": "USDS",
         "rank": 13,
-        "prezzo": 0.942261,
-        "cap": 7365579914,
-        "volume": 171361883,
-        "v24h": 0.6,
-        "v7g": 0,
-        "v30g": -0.02,
-        "v1a": 0.05,
-        "daAth": -5.65,
+        "prezzo": 0.943722,
+        "cap": 7386504463,
+        "volume": 149451471,
+        "v24h": 0.3,
+        "v7g": 0.02,
+        "v30g": 0.03,
+        "v1a": 0.06,
+        "daAth": -5.5,
         "ath": 0.99869,
         "athData": "2025-01-13",
-        "offerta": 7816692123,
+        "offerta": 7826991152,
         "offertaMax": null
       },
       {
@@ -2042,17 +2021,17 @@ window.ECO = {
         "simbolo": "XMR",
         "nome": "Monero",
         "rank": 14,
-        "prezzo": 373.85,
-        "cap": 7049943512,
-        "volume": 40791963,
-        "v24h": 0.67,
-        "v7g": 11.95,
-        "v30g": 3.86,
-        "v1a": -8.62,
-        "daAth": -45.46,
+        "prezzo": 371.24,
+        "cap": 6998135639,
+        "volume": 42506359,
+        "v24h": -0.49,
+        "v7g": 3.63,
+        "v30g": 0.08,
+        "v1a": -11.34,
+        "daAth": -45.84,
         "ath": 685.48,
         "athData": "2026-01-14",
-        "offerta": 18850750,
+        "offerta": 18850928,
         "offertaMax": null
       },
       {
@@ -2060,14 +2039,14 @@ window.ECO = {
         "simbolo": "DOGE",
         "nome": "Dogecoin",
         "rank": 15,
-        "prezzo": 0.04410968,
-        "cap": 6934431334,
-        "volume": 315927129,
-        "v24h": 2.08,
-        "v7g": -5.09,
-        "v30g": -19.57,
-        "v1a": -62.09,
-        "daAth": -92.67,
+        "prezzo": 0.04403642,
+        "cap": 6922726437,
+        "volume": 337463401,
+        "v24h": 1.11,
+        "v7g": -5.58,
+        "v30g": -20.02,
+        "v1a": -62.04,
+        "daAth": -92.68,
         "ath": 0.601466,
         "athData": "2021-05-07",
         "offerta": 157204572859,
@@ -2078,14 +2057,14 @@ window.ECO = {
         "simbolo": "WBT",
         "nome": "WhiteBIT Coin",
         "rank": 16,
-        "prezzo": 47.05,
-        "cap": 5572419778,
-        "volume": 84662526,
-        "v24h": 1.86,
-        "v7g": 2.93,
-        "v30g": -17,
-        "v1a": -12.53,
-        "daAth": -39,
+        "prezzo": 47.73,
+        "cap": 5653691482,
+        "volume": 101321988,
+        "v24h": 3.39,
+        "v7g": 4.74,
+        "v30g": -15.41,
+        "v1a": -11.29,
+        "daAth": -38.12,
         "ath": 77.13,
         "athData": "2026-10-02",
         "offerta": 118440716,
@@ -2096,14 +2075,14 @@ window.ECO = {
         "simbolo": "LINK",
         "nome": "Chainlink",
         "rank": 17,
-        "prezzo": 7.1,
-        "cap": 5526925426,
-        "volume": 139534854,
-        "v24h": 0.87,
-        "v7g": -2.49,
-        "v30g": -17.09,
-        "v1a": -39.61,
-        "daAth": -83.6,
+        "prezzo": 7.11,
+        "cap": 5534872960,
+        "volume": 151217705,
+        "v24h": 1.85,
+        "v7g": -1.68,
+        "v30g": -17.53,
+        "v1a": -39.2,
+        "daAth": -83.58,
         "ath": 43.32,
         "athData": "2021-05-09",
         "offerta": 778099970,
@@ -2114,14 +2093,14 @@ window.ECO = {
         "simbolo": "USDE",
         "nome": "Ethena USDe",
         "rank": 18,
-        "prezzo": 0.941765,
-        "cap": 4529712472,
-        "volume": 46056709,
-        "v24h": 0.59,
-        "v7g": 0.01,
-        "v30g": -0.02,
-        "v1a": 0.11,
-        "daAth": -4.61,
+        "prezzo": 0.94306,
+        "cap": 4535845409,
+        "volume": 32470047,
+        "v24h": 0.27,
+        "v7g": 0,
+        "v30g": 0,
+        "v1a": 0.06,
+        "daAth": -4.48,
         "ath": 0.987328,
         "athData": "2025-01-13",
         "offerta": 4809710422,
@@ -2132,17 +2111,17 @@ window.ECO = {
         "simbolo": "ADA",
         "nome": "Cardano",
         "rank": 19,
-        "prezzo": 0.118167,
-        "cap": 4445778066,
-        "volume": 211741006,
-        "v24h": 2.78,
-        "v7g": -1.31,
-        "v30g": -13.04,
-        "v1a": -64.48,
+        "prezzo": 0.117962,
+        "cap": 4438616618,
+        "volume": 246652240,
+        "v24h": 2.02,
+        "v7g": -1.29,
+        "v30g": -13.68,
+        "v1a": -64.33,
         "daAth": -95.47,
         "ath": 2.61,
         "athData": "2021-09-01",
-        "offerta": 37621438200,
+        "offerta": 37627421556,
         "offertaMax": 45000000000
       },
       {
@@ -2150,35 +2129,35 @@ window.ECO = {
         "simbolo": "DAI",
         "nome": "Dai",
         "rank": 20,
-        "prezzo": 0.942166,
-        "cap": 4026636421,
-        "volume": 153796247,
-        "v24h": 0.6,
-        "v7g": 0.01,
-        "v30g": -0.01,
-        "v1a": 0.1,
-        "daAth": -14.89,
+        "prezzo": 0.943794,
+        "cap": 4031646005,
+        "volume": 149501667,
+        "v24h": 0.32,
+        "v7g": 0,
+        "v30g": 0.02,
+        "v1a": 0.07,
+        "daAth": -14.74,
         "ath": 1.11,
         "athData": "2022-10-02",
-        "offerta": 4273273599,
+        "offerta": 4271743862,
         "offertaMax": null
       }
     ]
   },
   "classifica": {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "voci": [
       {
         "id": "mondo",
         "nome": "Azionario mondiale",
         "valuta": "€",
-        "m1": 3.61,
-        "m3": 3.21,
-        "ytd": 19.21,
-        "y1": 19.21,
+        "m1": 3.08,
+        "m3": 2.69,
+        "ytd": 18.6,
+        "y1": 18.6,
         "dalMax": 0,
-        "dalMin": 24,
-        "ma200": 7,
+        "dalMin": 23.4,
+        "ma200": 6.5,
         "vol": 13.2,
         "calo1a": -7.5
       },
@@ -2186,13 +2165,13 @@ window.ECO = {
         "id": "emergenti",
         "nome": "Mercati emergenti",
         "valuta": "€",
-        "m1": -0.14,
-        "m3": -6.93,
-        "ytd": 16.99,
-        "y1": 16.99,
-        "dalMax": -11.4,
-        "dalMin": 17,
-        "ma200": -2,
+        "m1": -1.09,
+        "m3": -7.81,
+        "ytd": 15.88,
+        "y1": 15.88,
+        "dalMax": -12.3,
+        "dalMin": 15.9,
+        "ma200": -2.9,
         "vol": 25.5,
         "calo1a": -19.7
       },
@@ -2200,12 +2179,12 @@ window.ECO = {
         "id": "stoxx50",
         "nome": "Europa (Euro Stoxx 50)",
         "valuta": "€",
-        "m1": 3.66,
-        "m3": 0.73,
-        "ytd": 8.95,
-        "y1": 8.95,
-        "dalMax": -3.6,
-        "dalMin": 14.8,
+        "m1": 3.6,
+        "m3": 0.67,
+        "ytd": 8.89,
+        "y1": 8.89,
+        "dalMax": -3.7,
+        "dalMin": 14.7,
         "ma200": 2.6,
         "vol": 16.6,
         "calo1a": -10.9
@@ -2214,10 +2193,10 @@ window.ECO = {
         "id": "ftsemib",
         "nome": "Italia (FTSE MIB)",
         "valuta": "€",
-        "m1": 4.82,
-        "m3": 0.58,
-        "ytd": 14.96,
-        "y1": 14.96,
+        "m1": 4.85,
+        "m3": 0.61,
+        "ytd": 14.99,
+        "y1": 14.99,
         "dalMax": -3.8,
         "dalMin": 20.6,
         "ma200": 2.7,
@@ -2228,27 +2207,27 @@ window.ECO = {
         "id": "sp500",
         "nome": "USA (S&P 500)",
         "valuta": "$",
-        "m1": 1.31,
-        "m3": -3.62,
-        "ytd": 8,
-        "y1": 7.21,
-        "dalMax": -5.4,
-        "dalMin": 16.5,
-        "ma200": -0.1,
-        "vol": 15.8,
+        "m1": -0.18,
+        "m3": -4.18,
+        "ytd": 7.1,
+        "y1": 7.1,
+        "dalMax": -6.2,
+        "dalMin": 15.6,
+        "ma200": -1,
+        "vol": 15.9,
         "calo1a": -11.8
       },
       {
         "id": "nasdaq",
         "nome": "Tecnologici USA (Nasdaq)",
         "valuta": "$",
-        "m1": 3.34,
-        "m3": -6.95,
-        "ytd": 7.29,
-        "y1": 6.48,
-        "dalMax": -9.7,
-        "dalMin": 19.9,
-        "ma200": -1.6,
+        "m1": 1.02,
+        "m3": -7.93,
+        "ytd": 6.4,
+        "y1": 6.4,
+        "dalMax": -10.4,
+        "dalMin": 18.9,
+        "ma200": -2.5,
         "vol": 22.2,
         "calo1a": -18.1
       },
@@ -2263,7 +2242,7 @@ window.ECO = {
         "dalMax": -15.6,
         "dalMin": 21.3,
         "ma200": -2.7,
-        "vol": 30.4,
+        "vol": 30.3,
         "calo1a": -22
       },
       {
@@ -2291,20 +2270,20 @@ window.ECO = {
         "dalMax": -15.5,
         "dalMin": 3.1,
         "ma200": -7.8,
-        "vol": 15,
+        "vol": 14.9,
         "calo1a": -18.1
       },
       {
         "id": "brasile",
         "nome": "Brasile",
         "valuta": "R$",
-        "m1": -5.52,
-        "m3": -9.57,
-        "ytd": 4.58,
-        "y1": 4.58,
-        "dalMax": -19.4,
-        "dalMin": 5,
-        "ma200": -5.8,
+        "m1": -5.74,
+        "m3": -9.79,
+        "ytd": 4.33,
+        "y1": 4.33,
+        "dalMax": -19.6,
+        "dalMin": 4.7,
+        "ma200": -6,
         "vol": 25.1,
         "calo1a": -22.3
       },
@@ -2312,13 +2291,13 @@ window.ECO = {
         "id": "oro_eur",
         "nome": "Oro",
         "valuta": "€",
-        "m1": -0.08,
-        "m3": -9.24,
-        "ytd": -9.33,
-        "y1": -10.08,
-        "dalMax": -25.8,
-        "dalMin": 4.5,
-        "ma200": -12,
+        "m1": -0.55,
+        "m3": -9.79,
+        "ytd": -9.76,
+        "y1": -10.51,
+        "dalMax": -26.2,
+        "dalMin": 4.1,
+        "ma200": -12.3,
         "vol": 28.5,
         "calo1a": -29.1
       },
@@ -2326,27 +2305,27 @@ window.ECO = {
         "id": "argento",
         "nome": "Argento",
         "valuta": "$",
-        "m1": -3.14,
-        "m3": -30.83,
-        "ytd": -40.73,
-        "y1": -46.27,
-        "dalMax": -63.9,
-        "dalMin": 3.8,
-        "ma200": -33.3,
-        "vol": 67.8,
+        "m1": -5.28,
+        "m3": -32.36,
+        "ytd": -42.04,
+        "y1": -47.46,
+        "dalMax": -64.7,
+        "dalMin": 1.5,
+        "ma200": -34.5,
+        "vol": 67.7,
         "calo1a": -65.2
       },
       {
         "id": "platino",
         "nome": "Platino",
         "valuta": "$",
-        "m1": 6.07,
-        "m3": -18.99,
-        "ytd": -32.22,
-        "y1": -38.23,
-        "dalMax": -51.7,
-        "dalMin": 11.1,
-        "ma200": -19.4,
+        "m1": 5.75,
+        "m3": -19.24,
+        "ytd": -32.43,
+        "y1": -38.41,
+        "dalMax": -51.8,
+        "dalMin": 10.7,
+        "ma200": -19.5,
         "vol": 51.5,
         "calo1a": -56.5
       },
@@ -2354,27 +2333,27 @@ window.ECO = {
         "id": "rame",
         "nome": "Rame",
         "valuta": "$",
-        "m1": 1.8,
-        "m3": -15.22,
-        "ytd": -1.23,
-        "y1": -2.92,
-        "dalMax": -18.3,
-        "dalMin": 6.5,
-        "ma200": -9.9,
-        "vol": 27.7,
+        "m1": 0.86,
+        "m3": -16.01,
+        "ytd": -2.15,
+        "y1": -3.81,
+        "dalMax": -19,
+        "dalMin": 5.5,
+        "ma200": -10.7,
+        "vol": 27.5,
         "calo1a": -23.2
       },
       {
         "id": "brent",
         "nome": "Petrolio",
         "valuta": "$",
-        "m1": -10.84,
-        "m3": -17.62,
-        "ytd": 40.16,
-        "y1": 37.74,
-        "dalMax": -27.9,
-        "dalMin": 42.2,
-        "ma200": -11.3,
+        "m1": -10.66,
+        "m3": -17.45,
+        "ytd": 40.44,
+        "y1": 38.02,
+        "dalMax": -27.8,
+        "dalMin": 42.5,
+        "ma200": -11,
         "vol": 58.4,
         "calo1a": -39.5
       },
@@ -2382,20 +2361,20 @@ window.ECO = {
         "id": "btc",
         "nome": "Bitcoin",
         "valuta": "$",
-        "m1": -18.09,
-        "m3": -41.63,
-        "ytd": -45.04,
-        "y1": -44.85,
-        "dalMax": -49.7,
-        "dalMin": 13.4,
-        "ma200": -28.4,
+        "m1": -16.43,
+        "m3": -40.45,
+        "ytd": -43.93,
+        "y1": -43.73,
+        "dalMax": -48.7,
+        "dalMin": 15.7,
+        "ma200": -26.9,
         "vol": 50.3,
         "calo1a": -55.6
       }
     ]
   },
   "storia": {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "fonte": "Yahoo Finance, dati mensili",
     "indici": [
       {
@@ -2413,7 +2392,7 @@ window.ECO = {
           "ritorno": "2013-03",
           "mesi": 65
         },
-        "dalMassimo": -3.8,
+        "dalMassimo": -4.6,
         "finestre": [
           {
             "anni": 1,
@@ -2583,7 +2562,7 @@ window.ECO = {
           ],
           [
             2026,
-            8
+            7.1
           ]
         ]
       },
@@ -2602,7 +2581,7 @@ window.ECO = {
           "ritorno": "2014-11",
           "mesi": 177
         },
-        "dalMassimo": -7.5,
+        "dalMassimo": -8.3,
         "finestre": [
           {
             "anni": 1,
@@ -2772,7 +2751,7 @@ window.ECO = {
           ],
           [
             2026,
-            7.3
+            6.4
           ]
         ]
       },
@@ -2791,7 +2770,7 @@ window.ECO = {
           "ritorno": "2023-12",
           "mesi": 199
         },
-        "dalMassimo": -1.6,
+        "dalMassimo": -1.7,
         "finestre": [
           {
             "anni": 1,
@@ -3483,7 +3462,7 @@ window.ECO = {
         "inizio": "2000-08",
         "fine": "2026-12",
         "anni": 26.3,
-        "cagr": 10.2,
+        "cagr": 10.1,
         "calo": {
           "valore": -42,
           "picco": "2011-08",
@@ -3491,7 +3470,7 @@ window.ECO = {
           "ritorno": "2020-07",
           "mesi": 107
         },
-        "dalMassimo": -25.1,
+        "dalMassimo": -25.5,
         "finestre": [
           {
             "anni": 1,
@@ -3645,7 +3624,7 @@ window.ECO = {
           ],
           [
             2026,
-            -18.1
+            -18.6
           ]
         ]
       }
@@ -3782,7 +3761,7 @@ window.ECO = {
       51193,
       51397,
       51583,
-      51668.08
+      51683.41
     ],
     "stoxx50": [
       6328.0898,
@@ -3914,7 +3893,7 @@ window.ECO = {
       6241.5,
       6290.6401,
       6296.8799,
-      6314.88
+      6311.32
     ],
     "dax": [
       24995.8105,
@@ -4178,10 +4157,9 @@ window.ECO = {
       131.28,
       132.34,
       132.65,
-      133.29
+      132.61
     ],
     "sp500": [
-      7357.4902,
       7354.02,
       7440.4302,
       7499.3599,
@@ -4310,10 +4288,10 @@ window.ECO = {
       7378.4399,
       7430.9302,
       7418.9702,
-      7393.4
+      7393.3999,
+      7331.44
     ],
     "dow": [
-      51920.6211,
       51876.1094,
       52182.7383,
       52319.1992,
@@ -4442,10 +4420,10 @@ window.ECO = {
       50106.4609,
       50539.1484,
       50481.9219,
-      50455.94
+      50455.9414,
+      49962.51
     ],
     "nasdaq": [
-      25358.5996,
       25297.6191,
       25820.1406,
       26213.7207,
@@ -4574,7 +4552,8 @@ window.ECO = {
       25028.9609,
       25187.1504,
       25090.6309,
-      24936.332
+      24936.3301,
+      24729.818
     ],
     "vix": [
       16.45,
@@ -4706,7 +4685,7 @@ window.ECO = {
       14.82,
       15.43,
       15.55,
-      15.59
+      16.82
     ],
     "us10y": [
       4.372,
@@ -4838,10 +4817,9 @@ window.ECO = {
       5.028,
       5.036,
       5.064,
-      5.072
+      5.056
     ],
     "eurusd": [
-      1.1269,
       1.1177,
       1.1186,
       1.1206,
@@ -4900,10 +4878,10 @@ window.ECO = {
       1.0678,
       1.0695,
       1.0677,
-      1.0662
+      1.0662,
+      1.0597
     ],
     "oro": [
-      4096.2998,
       4038.8999,
       4038.5,
       4082.3999,
@@ -5032,10 +5010,10 @@ window.ECO = {
       3646.7,
       3603.1001,
       3564.2,
-      3555.6
+      3534.5,
+      3534.5
     ],
     "argento": [
-      59.217,
       58.175,
       59.477,
       60.085,
@@ -5164,10 +5142,10 @@ window.ECO = {
       42.424,
       41.553,
       41.133,
-      41.57
+      40.65,
+      40.65
     ],
     "brent": [
-      71.99,
       73.15,
       72.92,
       71.57,
@@ -5296,10 +5274,10 @@ window.ECO = {
       90.8,
       90.15,
       89.37,
-      85.29
+      85.46,
+      85.46
     ],
     "btc": [
-      77755.2656,
       78964.4844,
       78564.9766,
       79027.4219,
@@ -5428,7 +5406,8 @@ window.ECO = {
       49236.9883,
       48965.0313,
       48033.0781,
-      48766.28
+      49755.75,
+      49755.75
     ],
     "btp10": [
       3.459,
@@ -5565,7 +5544,6 @@ window.ECO = {
       6.5
     ],
     "eurusd_y": [
-      1.1413,
       1.1378,
       1.1423,
       1.1438,
@@ -5694,10 +5672,10 @@ window.ECO = {
       1.0675,
       1.0698,
       1.0676,
-      1.0613
+      1.06,
+      1.06
     ],
     "eurgbp": [
-      0.8488,
       0.84645,
       0.84698,
       0.84763,
@@ -5756,10 +5734,10 @@ window.ECO = {
       0.8367,
       0.83718,
       0.83538,
-      0.83415
+      0.83415,
+      0.83448
     ],
     "eurchf": [
-      0.9359,
       0.9309,
       0.9326,
       0.9313,
@@ -5818,10 +5796,10 @@ window.ECO = {
       0.9249,
       0.9249,
       0.9237,
-      0.9242
+      0.9242,
+      0.921
     ],
     "oro_eur": [
-      115.39,
       114.13,
       113.67,
       114.75,
@@ -5950,7 +5928,8 @@ window.ECO = {
       109.83,
       108.28,
       107.34,
-      107.71
+      107.2,
+      107.2
     ],
     "benzina": [
       1.812,
@@ -6013,7 +5992,6 @@ window.ECO = {
       2.12
     ],
     "platino": [
-      1630.9,
       1574.5,
       1550.2,
       1588.9,
@@ -6142,10 +6120,10 @@ window.ECO = {
       1378.9,
       1367.5,
       1391.9,
-      1379
+      1374.8,
+      1374.8
     ],
     "rame": [
-      6.1415,
       6.0975,
       6.1925,
       6.1235,
@@ -6274,7 +6252,8 @@ window.ECO = {
       5.455,
       5.395,
       5.378,
-      5.5605
+      5.509,
+      5.509
     ],
     "emergenti": [
       47.74,
@@ -6406,7 +6385,7 @@ window.ECO = {
       44.175,
       44.2,
       44.625,
-      44.935
+      44.51
     ],
     "giappone": [
       72353.9609,
@@ -6934,7 +6913,7 @@ window.ECO = {
       166987,
       166997,
       168225,
-      168511.16
+      168104.05
     ]
   },
   "serieDate": {
